@@ -1,0 +1,1 @@
+import{t}from"./maquina.0ef_-iWJ.js";var e={discord:{cuerpo:`#a9b2ff`,hondo:`#7f89ea`,luz:`#eef0ff`,halo:`120,135,255`}},n=n=>t(n,()=>[],e);export{n as default};
