@@ -1,0 +1,1 @@
+var e=e=>new URLSearchParams(location.search).get(e);function t(e){let t=new URLSearchParams(location.search);Object.entries(e).forEach(([e,n])=>n?t.set(e,n):t.delete(e));let n=t.toString();history.replaceState(history.state,``,location.pathname+(n?`?`+n:``)+location.hash)}var n=e=>e.normalize(`NFD`).replace(/[\u0300-\u036f]/g,``).toLowerCase().trim();export{e as n,n as r,t};
