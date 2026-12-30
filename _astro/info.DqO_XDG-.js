@@ -1,1 +1,0 @@
-import{t}from"./maquina.BrVQ04iB.js";function e(e){let n=e.querySelector(`.wiki`);t(e,()=>[{e:n,u:.16},{e:n,u:.84}],{}).verter()}export{e as default};

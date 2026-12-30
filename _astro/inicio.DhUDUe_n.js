@@ -1,0 +1,1 @@
+import{t}from"./maquina.CeuSGIiz.js";var e={discord:{cuerpo:`#a9b2ff`,hondo:`#7f89ea`,luz:`#eef0ff`,halo:`120,135,255`}},n=n=>t(n,()=>[],e);export{n as default};
